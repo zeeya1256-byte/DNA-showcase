@@ -1,0 +1,74 @@
+<!--
+THESIS: A chapter-by-chapter field guide makes DNA easier to picture and question.
+OWN-WORLD: Saturated indigo pages, bright base colors, crisp scientific diagrams.
+STORY: Meet Zeeya, follow DNA from its letters through history, health, and species.
+FIRST VIEWPORT: A personal title and celebratory spark introduce the guide; the chapter count stays visible.
+FORM: Twenty short, navigable chapters with a distinct illustration for each topic.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2924a8">
+  <meta name="description" content="An illustrated, interactive DNA field guide by Zeeya.">
+  <title>Zeeya's DNA Field Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas class="spark-layer" id="spark-layer" aria-hidden="true"></canvas>
+
+  <div class="guide-shell" id="start">
+    <header class="topbar">
+      <a class="wordmark" href="#start" id="home-link" aria-label="Restart Zeeya's DNA Field Guide">
+        <span class="wordmark-mark" aria-hidden="true">Z</span>
+        <span>DNA FIELD GUIDE <span class="wordmark-slash">/</span> ZEEYA</span>
+      </a>
+      <div class="chapter-readout" aria-live="polite" aria-atomic="true">
+        <span class="readout-label">A little tour of life</span>
+        <span class="chapter-count" id="chapter-count">01 <span>/</span> 19</span>
+      </div>
+    </header>
+
+    <main class="chapter-view" id="chapter-view" aria-label="DNA field guide chapter">
+      <div class="chapter-grid">
+        <section class="chapter-copy" aria-labelledby="chapter-title">
+          <p class="chapter-kicker"><span class="kicker-dot"></span><span id="chapter-name">WELCOME</span></p>
+          <h1 class="chapter-title" id="chapter-title" tabindex="-1">
+            <span>Hi, I'm</span>
+            <span class="title-highlight">Zeeya.</span>
+          </h1>
+          <p class="chapter-intro" id="chapter-intro">A tiny tour of the molecule that carries life's instructions.</p>
+          <p class="chapter-note" id="chapter-note">One sequence. A whole world of questions.</p>
+        </section>
+
+        <aside class="artboard" id="artboard" aria-label="Chapter illustration">
+          <div class="artboard-heading">
+            <span id="art-label">A FIRST LOOK</span>
+            <span class="artboard-mark" aria-hidden="true">Z / LAB NOTES</span>
+          </div>
+          <div class="artwork" id="artwork"></div>
+          <p class="artboard-caption" id="art-caption">Explore DNA, one idea at a time.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="guide-controls">
+      <div class="progress-readout">
+        <span class="progress-track" aria-hidden="true"><span class="progress-fill" id="progress-fill"></span></span>
+        <span class="progress-label" id="progress-label">WELCOME</span>
+      </div>
+      <nav class="chapter-navigation" aria-label="Guide chapters">
+        <button class="previous-button" id="previous-button" type="button" disabled>
+          <span aria-hidden="true">←</span><span>Previous</span>
+        </button>
+        <button class="next-button" id="next-button" type="button">
+          <span id="next-label">Next</span><span class="next-arrow" aria-hidden="true">↗</span>
+        </button>
+      </nav>
+    </footer>
+    <p class="keyboard-hint">Use ← and → to move between chapters</p>
+  </div>
+</body>
+</html>
